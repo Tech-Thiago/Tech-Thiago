@@ -1,6 +1,6 @@
 - 👋 Olá, Eu sou @Tech-Thiago.
-- 👀 Estou interessado em vagas de emprego na área de programação.
-- 🌱 Atualmente estou aprenden Python e JavaScript.
+- 👀 Estou interessado em buscar conhecimento sobre ramo de programação.
+- 🌱 Atualmente estou aprendendo Python e JavaScript.
 - 💞️ Procuro colaborar em projetos.
 - 📫 Como chegar até mim ? Pode ser por meio do email, thiago.silvafisic@gmail.com
 
