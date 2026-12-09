@@ -1,28 +1,101 @@
-# Thiago Silva de Souza
+<div align="center">
 
-Estudante de Engenharia de Materiais na **UFG**. Desenvolvo ferramentas científicas independentes para a rotina de pesquisa acadêmica — da busca de artigos à revisão final.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=155&color=0:111827,50:1E3A5F,100:155E75&text=Thiago%20Silva%20de%20Souza&fontColor=F8FAFC&fontSize=38&fontAlignY=40&desc=ENGENHARIA%20DE%20MATERIAIS%20%7C%20UFG&descColor=BAE6FD&descAlignY=67&descSize=15" />
 
-[![Email](https://img.shields.io/badge/Email-thiago.silvafisic%40gmail.com-24292e?style=flat-square&logo=gmail&logoColor=white)](mailto:thiago.silvafisic@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-silva-materiais/)
+<br>
+
+### Desenvolvimento de ferramentas científicas
+
+<img src="https://img.shields.io/badge/PESQUISA-164E63?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EXPERIMENTA%C3%87%C3%83O-475569?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AN%C3%81LISE-0F766E?style=for-the-badge" />
+
+<br><br>
+
+<a href="mailto:thiago.silvafisic@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contato-0F766E?style=for-the-badge&logo=gmail&logoColor=white" height="34" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/thiago-silva-materiais/"><img src="https://img.shields.io/badge/LINKEDIN-Perfil-334155?style=for-the-badge&logo=linkedin&logoColor=white" height="34" /></a>
+
+</div>
 
 ---
 
-### Ferramentas para pesquisa em Engenharia de Materiais
+## <img src="https://img.shields.io/badge/01-PROJETOS-0F766E?style=for-the-badge&labelColor=172554" height="26" />
 
-| Projeto | Etapa | O que faz | Acesso |
-| :--- | :--- | :--- | :--- |
-| **Radar Científico Mestre** | 1. Revisão | Busca e acompanha artigos em bases científicas. | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/radar-cientifico-mestre) |
-| **PlanMat** | 2. Planejamento | Matrizes experimentais (DoE), ANOVA, Pareto e superfície de resposta. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://planmat-lab.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/planmat) |
-| **LabCalc** | 3. Bancada | Calculadoras de laboratório: diluições, estequiometria e conversões. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://labcalc-bancada.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/labcalc) |
-| **PlotMat** | 4. Análise | Leitura de arquivos brutos, gráficos para publicação e fitting de modelos. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://plotmat.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/plotmat) |
-| **AuditMat** | 5. Revisão | Auditor técnico de unidades (SI), decimais, incertezas e citações. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://audit-mat.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/auditmat) |
+### Laboratório de ferramentas científicas
+
+Desenvolvo ferramentas independentes para apoiar pesquisadores e estudantes de Engenharia de Materiais em diferentes etapas da pesquisa acadêmica — da revisão bibliográfica à análise e validação dos resultados.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="./assets/radar.png" width="24" align="absmiddle" />&nbsp; Radar Científico Mestre</h3>
+
+<img src="https://img.shields.io/badge/01-LITERATURA-475569?style=flat-square" />
+
+<p>Busca e acompanha artigos em bases científicas.</p>
+
+<a href="https://github.com/Tech-Thiago/radar-cientifico-mestre"><img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-334155?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="./assets/planmat.png" width="24" align="absmiddle" />&nbsp; PlanMat</h3>
+
+<img src="https://img.shields.io/badge/02-PLANEJAMENTO-0E7490?style=flat-square" />
+
+<p>Matrizes experimentais (DoE), ANOVA, Pareto e superfície de resposta.</p>
+
+<a href="https://planmat-lab.web.app/"><img src="https://img.shields.io/badge/ACESSAR-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>&nbsp;<a href="https://github.com/Tech-Thiago/planmat"><img src="https://img.shields.io/badge/C%C3%93DIGO-334155?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="./assets/labcalc.png" width="24" align="absmiddle" />&nbsp; LabCalc</h3>
+
+<img src="https://img.shields.io/badge/03-BANCADA-0F766E?style=flat-square" />
+
+<p>Calculadoras de laboratório: diluições, estequiometria e conversões.</p>
+
+<a href="https://labcalc-bancada.web.app/"><img src="https://img.shields.io/badge/ACESSAR-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>&nbsp;<a href="https://github.com/Tech-Thiago/labcalc"><img src="https://img.shields.io/badge/C%C3%93DIGO-334155?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="./assets/plotmat.png" width="24" align="absmiddle" />&nbsp; PlotMat</h3>
+
+<img src="https://img.shields.io/badge/04-AN%C3%81LISE-64748B?style=flat-square" />
+
+<p>Leitura de arquivos brutos, gráficos para publicação e fitting de modelos.</p>
+
+<a href="https://plotmat.web.app/"><img src="https://img.shields.io/badge/ACESSAR-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>&nbsp;<a href="https://github.com/Tech-Thiago/plotmat"><img src="https://img.shields.io/badge/C%C3%93DIGO-334155?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3><img src="./assets/auditmat.png" width="24" align="absmiddle" />&nbsp; AuditMat</h3>
+
+<img src="https://img.shields.io/badge/05-REVIS%C3%83O-475569?style=flat-square" />
+
+<p>Auditor técnico de unidades (SI), decimais, incertezas e citações.</p>
+
+<a href="https://audit-mat.web.app/"><img src="https://img.shields.io/badge/ACESSAR-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a>&nbsp;<a href="https://github.com/Tech-Thiago/auditmat"><img src="https://img.shields.io/badge/C%C3%93DIGO-334155?style=for-the-badge&logo=github&logoColor=white" height="32" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### Tecnologias principais
+## <img src="https://img.shields.io/badge/02-TECNOLOGIAS-0F766E?style=for-the-badge&labelColor=172554" height="26" />
 
-![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
-![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat-square&logo=kotlin&logoColor=7F52FF)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,python,kotlin&theme=dark" height="42" />
+
+</div>
