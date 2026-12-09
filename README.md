@@ -1,26 +1,28 @@
 # Thiago Silva de Souza
 
-Estudante de Engenharia de Materiais na Universidade Federal de Goiás (UFG). Desenvolvo ferramentas digitais independentes voltadas para a rotina de pesquisa científica — da revisão bibliográfica à entrega do relatório ou artigo.
+Estudante de Engenharia de Materiais na **UFG**. Desenvolvo ferramentas científicas independentes para a rotina de pesquisa acadêmica — da busca de artigos à revisão final.
 
-## Ferramentas para pesquisa em Engenharia de Materiais
-
-Cada projeto abaixo funciona de forma independente, sem login obrigatório e com foco em uso direto no navegador ou no computador pessoal.
-
-| Etapa da pesquisa | Projeto | O que faz | Links |
-| :--- | :--- | :--- | :--- |
-| 1. Revisão bibliográfica | **Radar Científico Mestre** | Busca e acompanha artigos em bases científicas para facilitar o monitoramento da literatura. | [Código](https://github.com/Tech-Thiago/radar-cientifico-mestre) |
-| 2. Planejamento (DoE) | **PlanMat** | Monta matrizes experimentais e roda análises estatísticas (ANOVA, Pareto, superfície de resposta) para otimização de ensaios. | [Código](https://github.com/Tech-Thiago/planmat) · [Abrir app](https://planmat-lab.web.app/) |
-| 3. Bancada | **LabCalc** | Reúne calculadoras de uso diário no laboratório: diluições, estequiometria, proporções e conversões de fração mássica/volumétrica. | [Código](https://github.com/Tech-Thiago/labcalc) · [Abrir app](https://labcalc-bancada.web.app/) |
-| 4. Dados e gráficos | **PlotMat** | Lê arquivos brutos de equipamentos, gera gráficos no padrão de publicação e aplica modelos de caracterização. | [Código](https://github.com/Tech-Thiago/plotmat) · [Abrir app](https://plotmat.web.app/) |
-| 5. Revisão final | **AuditMat** | Revisa relatórios, TCCs, dissertações e artigos em busca de erros de unidades (SI), casas decimais, incertezas e citações de figuras. | [Código](https://github.com/Tech-Thiago/auditmat) · [Abrir app](https://audit-mat.web.app/) |
-
-### Princípios dos projetos
-- **Independência:** nenhuma ferramenta exige cadastro ou obriga o uso das demais.
-- **Privacidade:** dados experimentais e manuscritos inéditos são processados localmente sempre que possível, sem exposição pública.
-- **Transparência técnica:** cálculos e ajustes exibem fórmulas, unidades e critérios usados, para conferência antes de levar qualquer resultado para um artigo ou banca.
+[![Email](https://img.shields.io/badge/Email-thiago.silvafisic%40gmail.com-24292e?style=flat-square&logo=gmail&logoColor=white)](mailto:thiago.silvafisic@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-silva-materiais/)
 
 ---
 
-### Contato
-- **Instituição:** Engenharia de Materiais — UFG
-- **GitHub:** [github.com/Tech-Thiago](https://github.com/Tech-Thiago)
+### Ferramentas para pesquisa em Engenharia de Materiais
+
+| Projeto | Etapa | O que faz | Acesso |
+| :--- | :--- | :--- | :--- |
+| **Radar Científico Mestre** | 1. Revisão | Busca e acompanha artigos em bases científicas. | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/radar-cientifico-mestre) |
+| **PlanMat** | 2. Planejamento | Matrizes experimentais (DoE), ANOVA, Pareto e superfície de resposta. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://planmat-lab.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/planmat) |
+| **LabCalc** | 3. Bancada | Calculadoras de laboratório: diluições, estequiometria e conversões. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://labcalc-bancada.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/labcalc) |
+| **PlotMat** | 4. Análise | Leitura de arquivos brutos, gráficos para publicação e fitting de modelos. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://plotmat.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/plotmat) |
+| **AuditMat** | 5. Revisão | Auditor técnico de unidades (SI), decimais, incertezas e citações. | [![Abrir App](https://img.shields.io/badge/Abrir_App-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://audit-mat.web.app/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tech-Thiago/auditmat) |
+
+---
+
+### Tecnologias principais
+
+![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
+![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat-square&logo=kotlin&logoColor=7F52FF)
