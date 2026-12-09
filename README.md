@@ -2,13 +2,13 @@
 
 <img width="100%" src="assets/banner.png" alt="Thiago Silva de Souza — Engenharia de Materiais, UFG">
 
-<br><br>
+<br>
 
 <img src="assets/tag-pesquisa.png" height="30" alt="Pesquisa" />
 <img src="assets/tag-experimentacao.png" height="30" alt="Experimentação" />
 <img src="assets/tag-analise.png" height="30" alt="Análise" />
 
-<br><br>
+<br>
 
 <a href="mailto:thiago.silvafisic@gmail.com"><img src="assets/btn-email.png" height="34" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/thiago-silva-materiais/"><img src="assets/btn-linkedin.png" height="34" alt="LinkedIn" /></a>
 
